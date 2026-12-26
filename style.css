@@ -1,0 +1,53 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.7;
+    color: #222;
+    background: #fafafa;
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+  
+  nav {
+    display: flex;
+    justify-content: flex-end;
+    gap: 24px;
+    padding: 24px 0;
+  }
+  
+  a {
+    color: #222;
+    text-decoration: none;
+  }
+  
+  a:hover {
+    color: #2563eb;
+  }
+  
+  header {
+    padding: 96px 0;
+  }
+  
+  h1 {
+    font-size: 2.5rem;
+    line-height: 1.2;
+    margin-bottom: 12px;
+  }
+  
+  header p {
+    color: #666;
+    font-size: 1.15rem;
+  }
+  
+  section {
+    padding: 48px 0;
